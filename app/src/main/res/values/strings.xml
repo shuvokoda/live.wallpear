@@ -1,0 +1,10 @@
+<resources>
+    <string name="app_name">DepthClock</string>
+    <string name="wallpaper_description">3D depth-effect live clock wallpaper with customizable typography, colors, and layered foreground cutouts.</string>
+    <string name="cd_settings_about">Settings and About</string>
+    <string name="cd_back">Navigate back</string>
+    <string name="cd_reset">Reset theme settings</string>
+    <string name="cd_delete_theme">Delete custom theme</string>
+    <string name="cd_close">Close</string>
+    <string name="cd_depth_preview">3D depth clock live preview</string>
+</resources>
